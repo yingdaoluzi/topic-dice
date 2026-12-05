@@ -1,12 +1,12 @@
-# 话题骰子 · Deep Topic Dice
+﻿# 话题骰子 · Deep Topic Dice
 
 > 随机抽一个话题，然后想很久。
 
 一个**单文件、离线可用**的深度思考工具。799 个话题，按 7 个板块 / 42 个分类组织，
 每个话题都带「三条追问阶梯」和一条「反打」——不给你标准答案，只给你往下掉的地方。
 
-- **在线版（手机浏览器打开即用）**：`https://yingdaoluzi.github.io/话题骰子-topic-dice/`
-- **APK**：见 [Releases](https://github.com/yingdaoluzi/话题骰子-topic-dice/releases)
+- **在线版（手机浏览器打开即用）**：`https://yingdaoluzi.github.io/topic-dice/`
+- **APK**：见 [Releases](https://github.com/yingdaoluzi/topic-dice/releases)
 
 ---
 
